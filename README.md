@@ -17,6 +17,3 @@ CS Course Manager is a polished public static website for a CSIT 212 final proje
 - CSS
 - Vanilla JavaScript
 
-## GitHub Pages
-
-This project is ready to deploy as a static site on GitHub Pages with no build step required. Upload the files to a repository and enable GitHub Pages from the repository settings.
