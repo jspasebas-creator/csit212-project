@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CS Course Manager | AI Process</title>
+    <meta
+      name="description"
+      content="See how the CS Course Manager website was created with an AI autocoding workflow."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="ai-process">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="brand-lockup">
+          <a class="brand-mark" href="index.html">CS</a>
+          <div>
+            <p class="eyebrow">Student Productivity Hub</p>
+            <a class="brand-text" href="index.html">CS Course Manager</a>
+          </div>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <a href="index.html">Dashboard</a>
+          <a href="courses.html">Courses</a>
+          <a href="assignments.html">Assignments</a>
+          <a href="study-planner.html">Study Planner</a>
+          <a href="resources.html">Resources</a>
+          <a href="ai-process.html">AI Process</a>
+        </nav>
+      </header>
+
+      <main id="main-content">
+        <section class="page-intro panel reveal">
+          <p class="eyebrow">AI Process</p>
+          <h1>This website was created through an AI autocoding workflow.</h1>
+          <p>
+            The project was planned, written, and refined with AI-generated HTML, CSS, and
+            JavaScript so the final site meets the requirement of being produced by an AI tool.
+          </p>
+        </section>
+
+        <section class="content-grid-two">
+          <article class="panel reveal">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Workflow Summary</p>
+                <h2>How AI Shaped the Site</h2>
+              </div>
+            </div>
+            <div class="process-list">
+              <article class="process-card">
+                <span class="step-index">01</span>
+                <h3>Planning</h3>
+                <p>
+                  AI organized the site into six pages and identified the shared design system,
+                  navigation, and sample student data needed across the project.
+                </p>
+              </article>
+              <article class="process-card">
+                <span class="step-index">02</span>
+                <h3>Design</h3>
+                <p>
+                  AI generated the modern visual style, responsive layout rules, card patterns, and
+                  color palette used on every page.
+                </p>
+              </article>
+              <article class="process-card">
+                <span class="step-index">03</span>
+                <h3>Content</h3>
+                <p>
+                  AI produced the sample courses, assignments, study sessions, resource lists, and
+                  study notes shown throughout the website.
+                </p>
+              </article>
+              <article class="process-card">
+                <span class="step-index">04</span>
+                <h3>Interactivity</h3>
+                <p>
+                  AI wrote the JavaScript that powers the assignment filters, summary cards, mobile
+                  menu, and page-specific content rendering.
+                </p>
+              </article>
+            </div>
+          </article>
+
+          <article class="panel reveal">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Major Prompts</p>
+                <h2>Prompt Log</h2>
+              </div>
+            </div>
+            <div class="prompt-list" id="promptList"></div>
+          </article>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>CS Course Manager</p>
+        <p>Built as a static website for a CSIT 212 final project.</p>
+        <p>&copy; <span id="currentYear"></span></p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

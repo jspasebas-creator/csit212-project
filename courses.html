@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CS Course Manager | Courses</title>
+    <meta
+      name="description"
+      content="Browse course details, progress, and study focus areas in CS Course Manager."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="courses">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="brand-lockup">
+          <a class="brand-mark" href="index.html">CS</a>
+          <div>
+            <p class="eyebrow">Student Productivity Hub</p>
+            <a class="brand-text" href="index.html">CS Course Manager</a>
+          </div>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <a href="index.html">Dashboard</a>
+          <a href="courses.html">Courses</a>
+          <a href="assignments.html">Assignments</a>
+          <a href="study-planner.html">Study Planner</a>
+          <a href="resources.html">Resources</a>
+          <a href="ai-process.html">AI Process</a>
+        </nav>
+      </header>
+
+      <main id="main-content">
+        <section class="page-intro panel reveal">
+          <p class="eyebrow">Courses</p>
+          <h1>Track active classes and what matters most in each one.</h1>
+          <p>
+            This page highlights current course progress, meeting schedules, and the next topic to
+            review so it is easier to decide where study time should go.
+          </p>
+        </section>
+
+        <section class="content-grid-two">
+          <article class="panel reveal">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Active Courses</p>
+                <h2>Semester Lineup</h2>
+              </div>
+            </div>
+            <div class="card-grid" id="courseGrid"></div>
+          </article>
+
+          <article class="panel reveal">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Quick Advice</p>
+                <h2>Where to Focus</h2>
+              </div>
+            </div>
+            <div class="insight-list" id="courseInsights"></div>
+          </article>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>CS Course Manager</p>
+        <p>Built as a static website for a CSIT 212 final project.</p>
+        <p>&copy; <span id="currentYear"></span></p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
