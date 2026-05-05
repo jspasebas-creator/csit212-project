@@ -54,6 +54,119 @@
           <article class="panel reveal">
             <div class="section-heading">
               <div>
+                <p class="eyebrow">Manage Courses</p>
+                <h2>Add or Edit a Course</h2>
+              </div>
+            </div>
+            <form class="form-grid" id="courseForm">
+              <input id="courseId" name="id" type="hidden" />
+
+              <label class="form-field">
+                <span>Course Code</span>
+                <input id="courseCode" name="code" type="text" placeholder="CSIT 212" required />
+              </label>
+
+              <label class="form-field">
+                <span>Course Title</span>
+                <input
+                  id="courseTitle"
+                  name="title"
+                  type="text"
+                  placeholder="Web Design and Development"
+                  required
+                />
+              </label>
+
+              <label class="form-field">
+                <span>Instructor</span>
+                <input
+                  id="courseInstructor"
+                  name="instructor"
+                  type="text"
+                  placeholder="Prof. Morgan Lee"
+                  required
+                />
+              </label>
+
+              <label class="form-field">
+                <span>Schedule</span>
+                <input
+                  id="courseSchedule"
+                  name="schedule"
+                  type="text"
+                  placeholder="Tue / Thu • 10:00 AM"
+                  required
+                />
+              </label>
+
+              <label class="form-field">
+                <span>Progress (%)</span>
+                <input
+                  id="courseProgress"
+                  name="progress"
+                  type="number"
+                  min="0"
+                  max="100"
+                  value="70"
+                  required
+                />
+              </label>
+
+              <label class="form-field form-field-wide">
+                <span>Current Focus</span>
+                <textarea
+                  id="courseFocus"
+                  name="focus"
+                  rows="3"
+                  placeholder="What should be studied next?"
+                  required
+                ></textarea>
+              </label>
+
+              <label class="form-field form-field-wide">
+                <span>Upcoming Item</span>
+                <input
+                  id="courseUpcoming"
+                  name="upcoming"
+                  type="text"
+                  placeholder="Quiz due May 10, 2026"
+                  required
+                />
+              </label>
+
+              <label class="form-field form-field-wide">
+                <span>Advisor Note</span>
+                <textarea
+                  id="courseNote"
+                  name="note"
+                  rows="3"
+                  placeholder="Short strategy or reminder for this course"
+                  required
+                ></textarea>
+              </label>
+
+              <div class="action-row">
+                <button class="button button-primary" type="submit">Save Course</button>
+                <button class="button button-secondary" id="courseCancelButton" type="button">
+                  Cancel Edit
+                </button>
+              </div>
+            </form>
+          </article>
+
+          <article class="panel reveal">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Summary</p>
+                <h2>Course Health</h2>
+              </div>
+            </div>
+            <div class="stack-list" id="courseSummary"></div>
+          </article>
+
+          <article class="panel reveal span-2">
+            <div class="section-heading">
+              <div>
                 <p class="eyebrow">Active Courses</p>
                 <h2>Semester Lineup</h2>
               </div>
@@ -61,7 +174,7 @@
             <div class="card-grid" id="courseGrid"></div>
           </article>
 
-          <article class="panel reveal">
+          <article class="panel reveal span-2">
             <div class="section-heading">
               <div>
                 <p class="eyebrow">Quick Advice</p>

@@ -51,6 +51,120 @@
         </section>
 
         <section class="content-grid-two">
+          <article class="panel reveal">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Manage Study Blocks</p>
+                <h2>Add or Edit a Session</h2>
+              </div>
+            </div>
+            <form class="form-grid" id="plannerForm">
+              <input id="plannerId" name="id" type="hidden" />
+
+              <label class="form-field">
+                <span>Day</span>
+                <select id="plannerDay" name="day">
+                  <option>Monday</option>
+                  <option>Tuesday</option>
+                  <option>Wednesday</option>
+                  <option>Thursday</option>
+                  <option>Friday</option>
+                  <option>Saturday</option>
+                  <option>Sunday</option>
+                </select>
+              </label>
+
+              <label class="form-field">
+                <span>Time Block</span>
+                <input
+                  id="plannerBlock"
+                  name="block"
+                  type="text"
+                  placeholder="6:00 PM - 7:30 PM"
+                  required
+                />
+              </label>
+
+              <label class="form-field">
+                <span>Course</span>
+                <input
+                  id="plannerCourse"
+                  name="course"
+                  type="text"
+                  list="plannerCourseSuggestions"
+                  placeholder="CSIT 212"
+                  required
+                />
+              </label>
+
+              <label class="form-field form-field-wide">
+                <span>Study Task</span>
+                <textarea
+                  id="plannerTask"
+                  name="task"
+                  rows="3"
+                  placeholder="What should get done during this block?"
+                  required
+                ></textarea>
+              </label>
+
+              <div class="action-row">
+                <button class="button button-primary" type="submit">Save Study Block</button>
+                <button class="button button-secondary" id="plannerCancelButton" type="button">
+                  Cancel Edit
+                </button>
+              </div>
+            </form>
+
+            <datalist id="plannerCourseSuggestions"></datalist>
+          </article>
+
+          <article class="panel reveal">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Manage Goals</p>
+                <h2>Add or Edit an Exam Goal</h2>
+              </div>
+            </div>
+            <form class="form-grid" id="goalForm">
+              <input id="goalId" name="id" type="hidden" />
+
+              <label class="form-field form-field-wide">
+                <span>Goal Title</span>
+                <input
+                  id="goalTitle"
+                  name="title"
+                  type="text"
+                  placeholder="Data Structures Exam Prep"
+                  required
+                />
+              </label>
+
+              <label class="form-field">
+                <span>Progress (%)</span>
+                <input id="goalProgress" name="progress" type="number" min="0" max="100" value="50" />
+              </label>
+
+              <label class="form-field form-field-wide">
+                <span>Target</span>
+                <textarea
+                  id="goalTarget"
+                  name="target"
+                  rows="3"
+                  placeholder="Describe the milestone to finish"
+                  required
+                ></textarea>
+              </label>
+
+              <div class="action-row">
+                <button class="button button-primary" type="submit">Save Goal</button>
+                <button class="button button-secondary" id="goalCancelButton" type="button">
+                  Cancel Edit
+                </button>
+              </div>
+            </form>
+          </article>
+
           <article class="panel reveal span-2">
             <div class="section-heading">
               <div>
@@ -61,7 +175,7 @@
             <div class="weekly-grid" id="weeklyPlanner"></div>
           </article>
 
-          <article class="panel reveal">
+          <article class="panel reveal span-2">
             <div class="section-heading">
               <div>
                 <p class="eyebrow">Exam Preparation</p>

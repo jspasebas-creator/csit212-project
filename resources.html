@@ -54,6 +54,98 @@
           <article class="panel reveal">
             <div class="section-heading">
               <div>
+                <p class="eyebrow">Manage Links</p>
+                <h2>Add or Edit a Resource</h2>
+              </div>
+            </div>
+            <form class="form-grid" id="resourceForm">
+              <input id="resourceId" name="id" type="hidden" />
+
+              <label class="form-field">
+                <span>Title</span>
+                <input id="resourceTitle" name="title" type="text" placeholder="MDN Web Docs" required />
+              </label>
+
+              <label class="form-field">
+                <span>Category</span>
+                <input
+                  id="resourceCategory"
+                  name="category"
+                  type="text"
+                  placeholder="Frontend Reference"
+                  required
+                />
+              </label>
+
+              <label class="form-field form-field-wide">
+                <span>URL</span>
+                <input
+                  id="resourceUrl"
+                  name="url"
+                  type="url"
+                  placeholder="https://example.com"
+                  required
+                />
+              </label>
+
+              <label class="form-field form-field-wide">
+                <span>Description</span>
+                <textarea
+                  id="resourceDescription"
+                  name="description"
+                  rows="3"
+                  placeholder="Explain why this link is useful"
+                  required
+                ></textarea>
+              </label>
+
+              <div class="action-row">
+                <button class="button button-primary" type="submit">Save Resource</button>
+                <button class="button button-secondary" id="resourceCancelButton" type="button">
+                  Cancel Edit
+                </button>
+              </div>
+            </form>
+          </article>
+
+          <article class="panel reveal">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Manage Notes</p>
+                <h2>Add or Edit Study Notes</h2>
+              </div>
+            </div>
+            <form class="form-grid" id="noteForm">
+              <input id="noteId" name="id" type="hidden" />
+
+              <label class="form-field form-field-wide">
+                <span>Note Title</span>
+                <input id="noteTitle" name="title" type="text" placeholder="Database Review Notes" required />
+              </label>
+
+              <label class="form-field form-field-wide">
+                <span>Bullet Points</span>
+                <textarea
+                  id="noteBullets"
+                  name="bullets"
+                  rows="6"
+                  placeholder="Enter one bullet point per line"
+                  required
+                ></textarea>
+              </label>
+
+              <div class="action-row">
+                <button class="button button-primary" type="submit">Save Note</button>
+                <button class="button button-secondary" id="noteCancelButton" type="button">
+                  Cancel Edit
+                </button>
+              </div>
+            </form>
+          </article>
+
+          <article class="panel reveal span-2">
+            <div class="section-heading">
+              <div>
                 <p class="eyebrow">Links</p>
                 <h2>Useful Study Resources</h2>
               </div>
@@ -61,7 +153,7 @@
             <div class="card-grid" id="resourceGrid"></div>
           </article>
 
-          <article class="panel reveal">
+          <article class="panel reveal span-2">
             <div class="section-heading">
               <div>
                 <p class="eyebrow">Notes</p>

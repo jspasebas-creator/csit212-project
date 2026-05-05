@@ -50,16 +50,124 @@
           </p>
         </section>
 
-        <section class="panel reveal">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Task Board</p>
-              <h2>Assignment Tracker</h2>
+        <section class="content-grid-two">
+          <article class="panel reveal">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Manage Tasks</p>
+                <h2>Add or Edit an Assignment</h2>
+              </div>
             </div>
-          </div>
+            <form class="form-grid" id="assignmentForm">
+              <input id="assignmentId" name="id" type="hidden" />
 
-          <div class="filter-row" id="assignmentFilters" aria-label="Assignment filters"></div>
-          <div class="assignment-grid" id="assignmentGrid"></div>
+              <label class="form-field form-field-wide">
+                <span>Assignment Title</span>
+                <input
+                  id="assignmentTitle"
+                  name="title"
+                  type="text"
+                  placeholder="Final Website Project"
+                  required
+                />
+              </label>
+
+              <label class="form-field">
+                <span>Course</span>
+                <input
+                  id="assignmentCourse"
+                  name="course"
+                  type="text"
+                  list="courseSuggestions"
+                  placeholder="CSIT 212"
+                  required
+                />
+              </label>
+
+              <label class="form-field">
+                <span>Due Date</span>
+                <input id="assignmentDue" name="due" type="date" required />
+              </label>
+
+              <label class="form-field">
+                <span>Priority</span>
+                <select id="assignmentPriority" name="priority">
+                  <option>High</option>
+                  <option>Medium</option>
+                  <option>Low</option>
+                </select>
+              </label>
+
+              <label class="form-field">
+                <span>Status</span>
+                <select id="assignmentStatus" name="status">
+                  <option>Not Started</option>
+                  <option>In Progress</option>
+                  <option>Needs Review</option>
+                  <option>Completed</option>
+                </select>
+              </label>
+
+              <label class="form-field form-field-wide">
+                <span>Details</span>
+                <textarea
+                  id="assignmentDetails"
+                  name="details"
+                  rows="4"
+                  placeholder="Describe the task requirements"
+                  required
+                ></textarea>
+              </label>
+
+              <div class="action-row">
+                <button class="button button-primary" type="submit">Save Assignment</button>
+                <button
+                  class="button button-secondary"
+                  id="assignmentCancelButton"
+                  type="button"
+                >
+                  Cancel Edit
+                </button>
+              </div>
+            </form>
+
+            <datalist id="courseSuggestions"></datalist>
+          </article>
+
+          <article class="panel reveal">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Task Board</p>
+                <h2>Assignment Tracker</h2>
+              </div>
+            </div>
+
+            <div class="toolbar">
+              <div class="toolbar-group">
+                <label class="form-field compact-field">
+                  <span>Search</span>
+                  <input
+                    id="assignmentSearch"
+                    type="search"
+                    placeholder="Search assignments or courses"
+                  />
+                </label>
+              </div>
+              <div class="toolbar-group">
+                <label class="form-field compact-field">
+                  <span>Sort By</span>
+                  <select id="assignmentSort">
+                    <option value="due-asc">Due Date</option>
+                    <option value="priority-desc">Priority</option>
+                    <option value="course-asc">Course</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+
+            <div class="filter-row" id="assignmentFilters" aria-label="Assignment filters"></div>
+            <div class="assignment-grid" id="assignmentGrid"></div>
+          </article>
         </section>
       </main>
 

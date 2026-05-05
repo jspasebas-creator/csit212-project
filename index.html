@@ -46,24 +46,26 @@
             <p class="eyebrow">Spring Semester Command Center</p>
             <h1>Stay ahead of coursework, deadlines, and study goals in one clear dashboard.</h1>
             <p class="hero-text">
-              CS Course Manager gives a computer science student a single place to view active
-              classes, urgent assignments, planned study blocks, and trusted resources.
+              CS Course Manager gives a computer science student a single place to add, edit, and
+              track courses, urgent assignments, weekly study blocks, and trusted resources.
             </p>
             <div class="hero-actions">
-              <a class="button button-primary" href="assignments.html">Check Assignments</a>
-              <a class="button button-secondary" href="study-planner.html">Open Study Planner</a>
+              <a class="button button-primary" href="assignments.html">Manage Assignments</a>
+              <a class="button button-secondary" href="courses.html">Update Courses</a>
             </div>
           </div>
           <div class="hero-panel">
             <div class="hero-stat-card">
               <p class="mini-label">Current Focus</p>
-              <h2>Web Design Final</h2>
-              <p>Finish the project pages, review accessibility, and submit before the deadline.</p>
+              <h2 id="currentFocusTitle">Upcoming coursework</h2>
+              <p id="currentFocusText">
+                Review deadlines, update your task list, and keep your weekly plan realistic.
+              </p>
             </div>
-            <div class="hero-pill-row">
-              <span class="pill pill-brand">3 Active Courses</span>
-              <span class="pill pill-accent">6 Open Tasks</span>
-              <span class="pill pill-neutral">3 Study Goals</span>
+            <div class="hero-pill-row" id="heroPills">
+              <span class="pill pill-brand">0 Active Courses</span>
+              <span class="pill pill-accent">0 Open Tasks</span>
+              <span class="pill pill-neutral">0 Study Goals</span>
             </div>
           </div>
         </section>
@@ -110,6 +112,30 @@
               <a class="text-link" href="study-planner.html">Open planner</a>
             </div>
             <div class="planner-highlight-grid" id="plannerHighlights"></div>
+          </article>
+
+          <article class="panel reveal">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Data Center</p>
+                <h2>Your Saved Workspace</h2>
+              </div>
+            </div>
+            <p class="panel-copy">
+              Changes save locally in the browser, so this static website can still behave like a
+              real student planner without a backend.
+            </p>
+            <div class="action-row">
+              <button class="button button-secondary" id="exportDataButton" type="button">
+                Export Data
+              </button>
+              <button class="button button-danger" id="resetDataButton" type="button">
+                Restore Demo Data
+              </button>
+            </div>
+            <p class="helper-text" id="saveStatus">
+              Local browser storage is used when available.
+            </p>
           </article>
 
           <article class="panel reveal">
